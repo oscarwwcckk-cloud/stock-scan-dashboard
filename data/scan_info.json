@@ -1,15 +1,15 @@
 {
-  "synced_at": "2026-12-17T20:52:27",
-  "kq_scan_date": "2026-12-17 20:51:56",
+  "synced_at": "2026-12-18T20:52:05",
+  "kq_scan_date": "2026-12-18 20:51:36",
   "sepa_scan_date": "2026-07-23 18:39",
   "kq_rows": {
-    "EP Results": 168,
+    "EP Results": 148,
     "HTF Results": 13,
-    "Breakout Results": 38,
-    "VCP Results": 42,
-    "CWH Results": 11,
-    "Double Bottom": 76,
-    "IPO Base": 6,
+    "Breakout Results": 56,
+    "VCP Results": 34,
+    "CWH Results": 8,
+    "Double Bottom": 72,
+    "IPO Base": 7,
     "Flat Base": 2,
     "Scan Info": 12
   },
