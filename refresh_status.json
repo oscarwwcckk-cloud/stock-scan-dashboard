@@ -1,7 +1,7 @@
 {
-  "ok": true,
-  "time": "2026-12-20T16:23:17",
+  "ok": false,
+  "time": "2026-12-20T20:45:17",
   "kq_scan_date": "2026-12-18 20:51:36",
   "sepa_scan_date": "2026-07-23 18:39",
-  "message": "sync ok"
+  "message": "git error: fatal: unable to access 'https://github.com/oscarwwcckk-cloud/stock-scan-dashboard.git/': Could not resolve host: github.com\n"
 }
